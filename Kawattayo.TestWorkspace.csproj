@@ -2,7 +2,10 @@
   <PropertyGroup>
     <DesktopFeature>TestWorkspace</DesktopFeature>
     <DefineConstants>$(DefineConstants);KAWATTAYO_TRIAL_ONLY</DefineConstants>
-    <DefaultItemExcludes>$(DefaultItemExcludes);shared/**;cli/**;build/**</DefaultItemExcludes>
+    <DefaultItemExcludes>$(DefaultItemExcludes);shared/**;cli/**;build/**;tests/**</DefaultItemExcludes>
   </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Kawattayo.Core.Tests" />
+  </ItemGroup>
   <Import Project="shared/avalonia/SplitDesktop.targets" />
 </Project>
