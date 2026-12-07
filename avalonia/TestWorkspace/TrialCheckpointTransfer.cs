@@ -13,7 +13,7 @@ internal static class TrialCheckpointTransfer
             if (File.Exists(source + suffix) || File.Exists(target + suffix))
                 throw new IOException("DBが使用中、または復旧待ちです。旧版を正常終了してやり直してください。");
 
-        string part = Path.Combine(directory, ".checkpoint-import-" + Guid.NewGuid().ToString("N"));
+        string part = Path.Combine(directory, ".cp-" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(part);
         var oldFile = Path.Combine(part, "source.sqlite3");
         var newFile = Path.Combine(part, "result.sqlite3");
