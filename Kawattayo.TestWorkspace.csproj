@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <DesktopFeature>TestWorkspace</DesktopFeature>
+    <DefineConstants>$(DefineConstants);KAWATTAYO_TRIAL_ONLY</DefineConstants>
+    <DefaultItemExcludes>$(DefaultItemExcludes);shared/**;cli/**;build/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <Import Project="shared/avalonia/SplitDesktop.targets" />
+</Project>
