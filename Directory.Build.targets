@@ -1,0 +1,3 @@
+<Project>
+  <Import Project="shared/tool/OutputLayout.targets" />
+</Project>
